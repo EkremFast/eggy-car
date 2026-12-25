@@ -23,19 +23,21 @@
 
       .fallback {
         position: fixed;
-        inset: 0;
-        display: none;
-        place-items: center;
-        box-sizing: border-box;
-        padding: 24px;
+        right: 12px;
+        bottom: 12px;
+        padding: 10px 14px;
         color: #fff;
-        background: #111;
-        font: 16px/1.4 Arial, sans-serif;
-        text-align: center;
+        background: rgb(17 17 17 / 85%);
+        border-radius: 6px;
+        font: 14px/1.4 Arial, sans-serif;
       }
 
       .fallback a {
         color: #ffd700;
+      }
+
+      .fallback p {
+        margin: 0;
       }
     </style>
   </head>
@@ -43,32 +45,11 @@
     <iframe
       id="game"
       title="Eggy Car"
-      src="https://493104753-963057148227461038.preview.editmysite.com/uploads/b/139890129-825858355833705451/files/cleggycar.html"
+      src="https://html5.gamedistribution.com/rvvASMiM/59a98bf799ef499d9d7b9285bccaa196/"
       allowfullscreen
     ></iframe>
-    <div class="fallback" id="fallback" role="alert">
-      <div>
-        The game could not be loaded.
-        <br>
-        <a href="https://493104753-963057148227461038.preview.editmysite.com/uploads/b/139890129-825858355833705451/files/cleggycar.html" target="_blank" rel="noopener">
-          Open Eggy Car directly
-        </a>
-      </div>
+    <div class="fallback" role="status">
+      <p>Game not loading? <a href="https://html5.gamedistribution.com/rvvASMiM/59a98bf799ef499d9d7b9285bccaa196/" target="_blank" rel="noopener">Open Eggy Car directly</a>.</p>
     </div>
-    <script>
-      const game = document.getElementById("game");
-      const fallback = document.getElementById("fallback");
-      let loaded = false;
-
-      game.addEventListener("load", () => {
-        loaded = true;
-      });
-
-      window.setTimeout(() => {
-        if (!loaded) {
-          fallback.style.display = "grid";
-        }
-      }, 15000);
-    </script>
   </body>
 </html>
